@@ -55,6 +55,7 @@
 | [0542-01-matrix](https://github.com/kibeom-kim/leetcode/tree/master/0542-01-matrix) |
 | [0704-binary-search](https://github.com/kibeom-kim/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/kibeom-kim/leetcode/tree/master/0733-flood-fill) |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Hash Table
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [0169-majority-element](https://github.com/kibeom-kim/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/kibeom-kim/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kibeom-kim/leetcode/tree/master/0242-valid-anagram) |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Binary Search
 |  |
 | ------- |
@@ -164,6 +166,7 @@
 | [0053-maximum-subarray](https://github.com/kibeom-kim/leetcode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kibeom-kim/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/kibeom-kim/leetcode/tree/master/0169-majority-element) |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Counting
 |  |
 | ------- |
@@ -221,6 +224,7 @@
 | [0067-add-binary](https://github.com/kibeom-kim/leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/kibeom-kim/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kibeom-kim/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Memoization
 |  |
 | ------- |
@@ -267,4 +271,20 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/kibeom-kim/leetcode/tree/master/0200-number-of-islands) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/kibeom-kim/leetcode/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
